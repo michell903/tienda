@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tiendita</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Agrega el producto</h1>
+
+    <div class="formulario">
+      <input id="nombre" placeholder="Nombre" />
+      <input id="precio" type="text" placeholder="Precio" />
+      <input id="cantidad" type="text" placeholder="Cantidad" />
+
+      <button onclick="agregarProducto()">Agregar</button>
+      <button onclick="actualizarProducto()">Actualizar</button>
+    </div>
+
+    <h2>Lista de Productos</h2>
+
+    <table id="tabla">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Precio</th>
+          <th>Cantidad</th>
+          <th></th>
+        </tr>
+      </thead>
+
+      <tbody></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
